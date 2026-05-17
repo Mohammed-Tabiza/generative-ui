@@ -1,0 +1,35 @@
+{
+  "fixtures": [
+    {
+      "match": {
+        "userMessage": "Liste tous les plans disponibles"
+      },
+      "response": {
+        "content": {
+          "kind": "list",
+          "text": "Voici l'ensemble des plans disponibles pour ton activite.",
+          "items": [
+            {
+              "id": "starter",
+              "title": "Starter",
+              "subtitle": "A partir de 29 EUR/mois",
+              "description": "Parfait pour commencer avec la Generative UI"
+            },
+            {
+              "id": "professional",
+              "title": "Professional",
+              "subtitle": "A partir de 79 EUR/mois",
+              "description": "Pour les equipes qui veulent plus de flexibilite"
+            },
+            {
+              "id": "enterprise",
+              "title": "Enterprise",
+              "subtitle": "Tarification personnalisee",
+              "description": "Solutions completes et support dedie"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

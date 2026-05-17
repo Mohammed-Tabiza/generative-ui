@@ -1,0 +1,21 @@
+{
+  "fixtures": [
+    {
+      "match": {
+        "userMessage": "Montre moi un produit"
+      },
+      "response": {
+        "content": {
+          "kind": "product",
+          "text": "Voici une interface generee pour representer le meilleur choix.",
+          "product": {
+            "id": "starter",
+            "name": "Starter AI Workspace",
+            "description": "Un espace de travail leger pour tester des workflows IA avec chat, documents et generation de composants.",
+            "price": 29
+          }
+        }
+      }
+    }
+  ]
+}

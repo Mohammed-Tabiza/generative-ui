@@ -1,0 +1,10 @@
+[project]
+name = "exemple-5-agui-a2ui-composition-backend"
+version = "0.1.0"
+description = "AG-UI transport carrying A2UI v0.9 payloads"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "fastapi>=0.136.1",
+    "uvicorn[standard]>=0.46.0",
+]

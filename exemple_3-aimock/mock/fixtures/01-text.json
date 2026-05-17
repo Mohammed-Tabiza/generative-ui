@@ -1,0 +1,15 @@
+{
+  "fixtures": [
+    {
+      "match": {
+        "userMessage": "Explique la Generative UI"
+      },
+      "response": {
+        "content": {
+          "kind": "text",
+          "text": "La Generative UI consiste a laisser l'agent choisir la bonne forme d'interface pour la reponse : texte, carte, tableau, formulaire ou workflow."
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "fixtures": [
+    {
+      "match": {
+        "userMessage": "Comment puis-je te faire un retour"
+      },
+      "response": {
+        "content": {
+          "kind": "feedback",
+          "text": "J'aimerais entendre tes commentaires pour ameliorer mon assistance.",
+          "feedback": {
+            "id": "feedback-form",
+            "title": "Formulaire de retour",
+            "description": "Partage tes suggestions pour ameliorer ton experience",
+            "fields": [
+              {
+                "name": "satisfaction",
+                "label": "Satisfaction generale",
+                "type": "rating"
+              },
+              {
+                "name": "comment",
+                "label": "Tes commentaires",
+                "type": "textarea"
+              },
+              {
+                "name": "email",
+                "label": "Adresse email",
+                "type": "email"
+              }
+            ]
+          }
+        }
+      }
+    }
+  ]
+}

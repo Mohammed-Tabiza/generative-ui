@@ -1,0 +1,30 @@
+{
+  "fixtures": [
+    {
+      "match": {
+        "userMessage": "Fais un devis pour 3 licences"
+      },
+      "response": {
+        "content": {
+          "kind": "quote",
+          "text": "J'ai compose un devis simple a partir de ta demande.",
+          "quote": {
+            "id": "quote-2026-001",
+            "title": "Proposition commerciale",
+            "lines": [
+              {
+                "label": "3 licences Starter AI Workspace",
+                "amount": 87
+              },
+              {
+                "label": "Configuration initiale",
+                "amount": 120
+              }
+            ],
+            "total": 207
+          }
+        }
+      }
+    }
+  ]
+}

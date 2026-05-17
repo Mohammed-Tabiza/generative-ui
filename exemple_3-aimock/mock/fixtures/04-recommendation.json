@@ -1,0 +1,27 @@
+{
+  "fixtures": [
+    {
+      "match": {
+        "userMessage": "Quel plan me recommandes-tu"
+      },
+      "response": {
+        "content": {
+          "kind": "recommendation",
+          "text": "Base sur ton utilisation, je te recommande le plan Professional qui offre plus de flexibilite.",
+          "recommendation": {
+            "id": "professional",
+            "title": "Plan Professional",
+            "description": "Ideal pour les equipes qui ont besoin de plus de puissance et de personnalisation.",
+            "features": [
+              "Workflows avances",
+              "Support prioritaire",
+              "Integrations personnalisees"
+            ],
+            "price": 79,
+            "cta": "Essayer gratuitement"
+          }
+        }
+      }
+    }
+  ]
+}
